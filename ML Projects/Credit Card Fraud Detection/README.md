@@ -24,13 +24,6 @@ The dataset is not included in this repo because of its size. Download `creditca
 5. **Evaluation:** used precision, recall, F1, ROC-AUC and PR-AUC. Accuracy is deliberately not used, since a model that predicts "not fraud" every time would already score about 99.8%.
 6. **Interpretation:** plotted Random Forest feature importances to see which features drive the predictions.
 
-## Results
-
-| Model | Precision (Fraud) | Recall (Fraud) | F1 (Fraud) | ROC-AUC | PR-AUC |
-|---|---|---|---|---|---|
-| Logistic Regression + SMOTE | | | | | |
-| Random Forest (balanced) | | | | | |
-
 ## Tech Stack
 
 Python, pandas, NumPy, scikit-learn, imbalanced-learn, matplotlib, seaborn
