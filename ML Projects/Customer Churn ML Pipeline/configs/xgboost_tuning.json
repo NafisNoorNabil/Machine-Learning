@@ -1,0 +1,15 @@
+{
+    "model_params": {
+        "n_estimators": 296,
+        "learning_rate": 0.038274149852131754,
+        "max_depth": 2,
+        "subsample": 0.6558873545521309,
+        "colsample_bytree": 0.8260724494735301,
+        "min_child_weight": 7,
+        "gamma": 3.185739362922606,
+        "reg_alpha": 4.507156149211946,
+        "reg_lambda": 1.4236791358574956
+    },
+    "threshold": 0.6,
+    "validation_ap": 0.6548519222958223
+}
